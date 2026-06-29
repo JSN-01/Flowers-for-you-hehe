@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Beautiful Presentation Bouquet</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Georgia", serif;
+      background: radial-gradient(circle at center, #ffffff 0%, #ede6da 100%);
+      padding: 20px;
+      color: #3e322b;
+    }
+
+    .card {
+      position: relative;
+      width: min(95vw, 480px);
+      padding: 40px 30px 35px;
+      border-radius: 32px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 30px 70px rgba(100, 85, 70, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      text-align: center;
+    }
+
+    .title {
+      font-size: clamp(1.6rem, 4.5vw, 2.2rem);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: #3a2e2b;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 0.9rem;
+      color: #80726b;
+      margin-bottom: 25px;
+    }
+
+    .bouquet-container {
+      position: relative;
+      width: 100%;
+      max-width: 360px;
+      height: 460px;
+      margin: 0 auto;
+    }
+
+    .bouquet-svg {
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 15px 25px rgba(80, 65, 50, 0.12));
+    }
+
+    .message-box {
+      margin-top: 25px;
+      font-size: 1rem;
+      font-weight: 500;
+      color: #564740;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .heart-icon {
+      color: #a67c52;
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="title">CONGRATULATIONS!</div>
+    <div class="subtitle">Hey pretty. Flowers for you ;) hehehe </div>
+
+    <div class="bouquet-container">
+      <svg class="bouquet-svg" viewBox="0 0 360 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+        
+        <defs>
+          <linearGradient id="paper-grad-back" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fffef9"/>
+            <stop offset="70%" stop-color="#fdf9ee"/>
+            <stop offset="100%" stop-color="#eadecd"/>
+          </linearGradient>
+          
+          <linearGradient id="paper-grad-front" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="100%" stop-color="#f4eee1"/>
+          </linearGradient>
+
+          <linearGradient id="paper-handle-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#ebdcb9"/>
+            <stop offset="50%" stop-color="#fffdf7"/>
+            <stop offset="100%" stop-color="#dcd0bd"/>
+          </linearGradient>
+
+          <linearGradient id="ribbon-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="100%" stop-color="#f5efe1"/>
+          </linearGradient>
+
+          <radialGradient id="sunflower-core" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#0f0701"/>
+            <stop offset="65%" stop-color="#241103"/>
+            <stop offset="85%" stop-color="#3d1f08"/>
+            <stop offset="93%" stop-color="#5c340e"/>
+            <stop offset="100%" stop-color="#a36b12"/>
+          </radialGradient>
+
+          <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+            <feDropShadow dx="2" dy="6" stdDeviation="5" flood-color="#544338" flood-opacity="0.12"/>
+          </filter>
+
+          <!-- Master Sunflower Blueprint: Rigidly Anchored Exactly at 0,0 Baseline -->
+          <g id="sunflower-premium">
+            <!-- Tier 1: Deep Golden/Amber Petals -->
+            <g fill="#e68a00">
+              <path d="M0 0 C-8 -30 -12 -45 0 -58 C12 -45 8 -30 0 0" transform="rotate(0)"/>
+              <path d="M0 0 C-8 -30 -12 -45 0 -58 C12 -45 8 -30 0 0" transform="rotate(30)"/>
+              <path d="M0 0 C-8 -30 -12 -45 0 -58 C12 -45 8 -30 0 0" transform="rotate(60)"/>
+              <path d="M0 0 C-8 -30 -12 -45 0 -58 C12 -45 8 -30 0 0" transform="rotate(90)"/>
+              <path d="M0 0 C-8 -30 -12 -45 0 -58 C12 -45 8 -30 0 0" transform="rotate(120)"/>
+              <path d="M0 0 C-8 -30 -12 -45 0 -58 C12 -45 8 -30 0 0" transform="rotate(150)"/>
+              <path d="M0 0 C-8 -30 -12 -45 0 -58 C12 -45 8 -30 0 0" transform="rotate(180)"/>
+              <path d="M0 0 C-8 -30 -12 -45 0 -58 C12 -45 8 -30 0 0" transform="rotate(210)"/>
+              <path d="M0 0 C-8 -30 -12 -45 0 -58 C12 -45 8 -30 0 0" transform="rotate(240)"/>
+              <path d="M0 0 C-8 -30 -12 -45 0 -58 C12 -45 8 -30 0 0" transform="rotate(270)"/>
+              <path d="M0 0 C-8 -30 -12 -45 0 -58 C12 -45 8 -30 0 0" transform="rotate(300)"/>
+              <path d="M0 0 C-8 -30 -12 -45 0 -58 C12 -45 8 -30 0 0" transform="rotate(330)"/>
+            </g>
+            <!-- Tier 2: Bright Yellow Layer (Slight Offset) -->
+            <g fill="#ffb703">
+              <path d="M0 0 C-7 -28 -10 -42 0 -54 C10 -42 7 -28 0 0" transform="rotate(15)"/>
+              <path d="M0 0 C-7 -28 -10 -42 0 -54 C10 -42 7 -28 0 0" transform="rotate(45)"/>
+              <path d="M0 0 C-7 -28 -10 -42 0 -54 C10 -42 7 -28 0 0" transform="rotate(75)"/>
+              <path d="M0 0 C-7 -28 -10 -42 0 -54 C10 -42 7 -28 0 0" transform="rotate(105)"/>
+              <path d="M0 0 C-7 -28 -10 -42 0 -54 C10 -42 7 -28 0 0" transform="rotate(135)"/>
+              <path d="M0 0 C-7 -28 -10 -42 0 -54 C10 -42 7 -28 0 0" transform="rotate(165)"/>
+              <path d="M0 0 C-7 -28 -10 -42 0 -54 C10 -42 7 -28 0 0" transform="rotate(195)"/>
+              <path d="M0 0 C-7 -28 -10 -42 0 -54 C10 -42 7 -28 0 0" transform="rotate(225)"/>
+              <path d="M0 0 C-7 -28 -10 -42 0 -54 C10 -42 7 -28 0 0" transform="rotate(255)"/>
+              <path d="M0 0 C-7 -28 -10 -42 0 -54 C10 -42 7 -28 0 0" transform="rotate(285)"/>
+              <path d="M0 0 C-7 -28 -10 -42 0 -54 C10 -42 7 -28 0 0" transform="rotate(315)"/>
+              <path d="M0 0 C-7 -28 -10 -42 0 -54 C10 -42 7 -28 0 0" transform="rotate(345)"/>
+            </g>
+            <!-- Tier 3: Organic Highlight Accent Petals -->
+            <g fill="#ffcc00">
+              <path d="M0 0 C-5 -24 -8 -38 0 -48 C8 -38 5 -24 0 0" transform="rotate(7)"/>
+              <path d="M0 0 C-5 -24 -8 -38 0 -48 C8 -38 5 -24 0 0" transform="rotate(37)"/>
+              <path d="M0 0 C-5 -24 -8 -38 0 -48 C8 -38 5 -24 0 0" transform="rotate(67)"/>
+              <path d="M0 0 C-5 -24 -8 -38 0 -48 C8 -38 5 -24 0 0" transform="rotate(97)"/>
+              <path d="M0 0 C-5 -24 -8 -38 0 -48 C8 -38 5 -24 0 0" transform="rotate(127)"/>
+              <path d="M0 0 C-5 -24 -8 -38 0 -48 C8 -38 5 -24 0 0" transform="rotate(157)"/>
+              <path d="M0 0 C-5 -24 -8 -38 0 -48 C8 -38 5 -24 0 0" transform="rotate(187)"/>
+              <path d="M0 0 C-5 -24 -8 -38 0 -48 C8 -38 5 -24 0 0" transform="rotate(217)"/>
+              <path d="M0 0 C-5 -24 -8 -38 0 -48 C8 -38 5 -24 0 0" transform="rotate(247)"/>
+              <path d="M0 0 C-5 -24 -8 -38 0 -48 C8 -38 5 -24 0 0" transform="rotate(277)"/>
+              <path d="M0 0 C-5 -24 -8 -38 0 -48 C8 -38 5 -24 0 0" transform="rotate(307)"/>
+              <path d="M0 0 C-5 -24 -8 -38 0 -48 C8 -38 5 -24 0 0" transform="rotate(337)"/>
+            </g>
+            <!-- Heavy Velvet Core Center -->
+            <circle cx="0" cy="0" r="20" fill="url(#sunflower-core)"/>
+            <circle cx="0" cy="0" r="15" fill="none" stroke="#4a270b" stroke-dasharray="2, 2" stroke-width="1.5" opacity="0.8"/>
+            <circle cx="0" cy="0" r="10" fill="none" stroke="#1c0e04" stroke-dasharray="2, 1" stroke-width="1" opacity="0.9"/>
+          </g>
+        </defs>
+
+        <!-- LAYER 1: Back Wrap Sheets -->
+        <g filter="url(#shadow)">
+          <path d="M180 380 C110 340 50 240 45 100 C80 60 150 40 195 70 C190 180 185 290 180 380 Z" fill="url(#paper-grad-back)" stroke="#d4c5b3" stroke-width="1.5"/>
+          <path d="M180 380 C250 340 310 240 315 100 C280 60 210 40 165 70 C170 180 175 290 180 380 Z" fill="url(#paper-grad-back)" stroke="#d4c5b3" stroke-width="1.5"/>
+        </g>
+
+        <!-- LAYER 2: Mid Wrap Folds -->
+        <g filter="url(#shadow)">
+          <path d="M180 380 C120 350 30 280 20 150 C60 120 120 110 160 140 C170 220 175 300 180 380 Z" fill="url(#paper-grad-back)" stroke="#cfbfa7" stroke-width="1"/>
+          <path d="M180 380 C240 350 330 280 340 150 C300 120 240 110 200 140 C190 220 185 300 180 380 Z" fill="url(#paper-grad-back)" stroke="#cfbfa7" stroke-width="1"/>
+        </g>
+
+        <!-- LAYER 3: Handle Base Wrap -->
+        <path d="M145 360 L135 440 C135 450 225 450 225 440 L215 360 Z" fill="url(#paper-handle-grad)" stroke="#cfbfa7" stroke-width="1.5"/>
+
+        <!-- LAYER 4: Foilage Accent Sprigs / Gypsophila -->
+        <g>
+          <path d="M120 180 C90 150 70 160 90 195 Q110 200 120 180 Z" fill="#4a6b53" opacity="0.85"/>
+          <path d="M240 180 C270 150 290 160 270 195 Q250 200 240 180 Z" fill="#4a6b53" opacity="0.85"/>
+          <path d="M180 120 C160 90 190 75 200 100 Q195 115 180 120 Z" fill="#577a61" opacity="0.9"/>
+          <g fill="#ffffff" stroke="#eadecd" stroke-width="0.5">
+            <circle cx="105" cy="145" r="3"/><circle cx="114" cy="138" r="3.5"/><circle cx="98" cy="156" r="2.5"/>
+            <circle cx="255" cy="145" r="3"/><circle cx="246" cy="138" r="3.5"/><circle cx="262" cy="156" r="2.5"/>
+          </g>
+        </g>
+
+        <!-- LAYER 5: Fixed & Normalized Snug-Fit Flower Pack System -->
+        <!-- Background Flower Row -->
+        <g transform="translate(180, 150) rotate(-5) scale(0.95)"><use href="#sunflower-premium"/></g> 
+        <g transform="translate(125, 195) rotate(25) scale(0.9)"><use href="#sunflower-premium"/></g> 
+        <g transform="translate(235, 195) rotate(-20) scale(0.9)"><use href="#sunflower-premium"/></g> 
+        
+        <!-- Foreground Overlapping Structural Rows -->
+        <g transform="translate(130, 260) rotate(-12) scale(0.95)"><use href="#sunflower-premium"/></g> 
+        <g transform="translate(230, 260) rotate(15) scale(0.95)"><use href="#sunflower-premium"/></g> 
+        <g transform="translate(180, 215) rotate(5) scale(1.1)"><use href="#sunflower-premium"/></g> 
+
+        <!-- LAYER 6: Front Flared Premium Paper Wrap Cone -->
+        <g filter="url(#shadow)">
+          <path d="M135 365 C155 370 205 370 225 365 C265 295 305 260 305 260 C305 260 230 270 180 270 C130 270 55 260 55 260 C55 260 95 295 135 365 Z" fill="url(#paper-grad-front)" stroke="#cfbfa7" stroke-width="1.2"/>
+        </g>
+
+        <!-- Studio Identity Badge Label -->
+        <g transform="translate(145, 310)">
+          <rect x="0" y="0" width="70" height="20" fill="#1a1a1a" rx="2"/>
+          <text x="35" y="13" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="6" font-weight="bold" letter-spacing="1" text-anchor="middle">YOU MADE IT!</text>
+        </g>
+
+        <!-- LAYER 7: Luxury Silk Wrap Bow Ribbon Tie -->
+        <g>
+          <path d="M165 375 C155 400 135 435 135 435 L148 433 L172 380 Z" fill="url(#ribbon-grad)" stroke="#d2c7b1" stroke-width="0.8"/>
+          <path d="M195 375 C205 400 225 435 225 435 L212 433 L188 380 Z" fill="url(#ribbon-grad)" stroke="#d2c7b1" stroke-width="0.8"/>
+          <path d="M175 373 C140 355 135 390 173 376 Z" fill="url(#ribbon-grad)" stroke="#d2c7b1" stroke-width="1"/>
+          <path d="M185 373 C220 355 225 390 187 376 Z" fill="url(#ribbon-grad)" stroke="#d2c7b1" stroke-width="1"/>
+          <rect x="171" y="366" width="18" height="15" fill="#fffdf9" stroke="#cbbfa8" stroke-width="1" rx="3"/>
+        </g>
+
+      </svg>
+    </div>
+
+    <div class="message-box">
+      I dont know what kind of flowers do you like, so I just made a digital sunflower boquet for you. <span class="heart-icon">🤎</span>
+    </div>
+  </div>
+
+</body>
+</html>
